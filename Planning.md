@@ -2,11 +2,13 @@
 
 ## Step 1 tasks (Pair 3)
 
-| Task | What it includes | Owner |
-|---|---|---|
-| Domain and rules | Class with the input data and its validations (exceptions); method that returns the recommendation following the rules of ET.02.04 | *to agree* |
-| Console | Command-line interface that reads the data and shows the recommendation, not coupled to the domain logic | *to agree* |
-| pom and README | Maven project `ISO2-2026-Grupo3A102-Testing-P3`, `.gitignore`, README with how to run it and the answers to the questions below | *to agree* |
+| # | Task | What it includes | Owner | Branch |
+|---|---|---|---|---|
+| T1 | Maven skeleton and README | `pom.xml` of `ISO2-2026-Grupo3A102-Testing-P3` with JUnit, Surefire and JaCoCo; `.gitignore`; empty packages for the domain and the console; README with how to run it and the answers to the questions below | David | `feature/maven-skeleton` |
+| T2 | Domain and rules | Class with the input data and its validations (exceptions); method that returns the recommendation following the rules of ET.02.04 and the answers to the questions below | Rodrigo | `feature/domain-rules` |
+| T3 | Console and CI | Command-line interface that reads the data and shows the recommendation, not coupled to the domain logic; GitHub Actions workflow that runs `mvn verify` on every pull request, like `maven.yml` of the main repository | Denis | `feature/console-ci` |
+
+T1 goes first, because T2 and T3 start from the skeleton on `develop`. The repository owner cannot approve his own pull requests, so each pull request is approved by another member of the trio.
 
 ## Questions to agree in the trio
 
@@ -27,7 +29,7 @@ The statement does not answer these questions. The answers go in the README befo
 
 | Step | Who | Date |
 |---|---|---|
-| Questions Q1–Q8 agreed | Pair 3 | Tue 24/11 |
+| Questions Q1–Q8 agreed; T1 (skeleton) merged into `develop` | Pair 3 | Tue 24/11 |
 | Step 1: code merged into `develop` | Pair 3 | Fri 27/11 |
 | Step 2: test design PDF | Pair 1 | Fri 04/12 |
 | Step 3: JUnit tests, coverage ≥ 80 %, reports in the wiki | Pair 2 | Thu 10/12 |
