@@ -16,4 +16,10 @@ All the T2 issues are in the main repository: [#155](https://github.com/igrt08-u
 
 ## Pages
 
-- [[Planning]]: tasks of Step 1, questions to agree, dates and how we work.
+| Page | What you will find |
+|---|---|
+| [[Irrigation]] | What T2 and this problem are about: inputs, rules, and what each step delivers |
+| [[Planning]] | Plan to follow, tasks of Step 1, dates and how we work |
+| [[Traceability]] | What has been done, when, by whom, and what is pending |
+
+The design decisions (Q1–Q8, with their reason) are in the [README](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#decisions-on-the-statement).
