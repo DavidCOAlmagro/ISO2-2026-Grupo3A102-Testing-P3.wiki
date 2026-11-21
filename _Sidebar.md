@@ -4,6 +4,7 @@
 - [[Irrigation]]
 - [[Planning]]
 - [[Traceability]]
+- [[Test reports]]
 
 ### Links
 - [README and decisions Q1–Q8](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#decisions-on-the-statement)

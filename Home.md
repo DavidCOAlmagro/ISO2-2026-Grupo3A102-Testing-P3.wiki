@@ -21,5 +21,8 @@ All the T2 issues are in the main repository: [#155](https://github.com/igrt08-u
 | [[Irrigation]] | What T2 and this problem are about: inputs, rules, and what each step delivers |
 | [[Planning]] | Plan to follow, tasks of Step 1, dates and how we work |
 | [[Traceability]] | What has been done, when, by whom, and what is pending |
+| [[Test reports]] | Surefire and JaCoCo results of Step 3 (filled in by Pair 2) |
+
+**Next pair?** Pair 1 starts with the README section [For Pair 1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#for-pair-1--test-design-step-2); Pair 2 with [For Pair 2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#for-pair-2--junit-tests-step-3).
 
 The design decisions (Q1–Q8, with their reason) are in the [README](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#decisions-on-the-statement).

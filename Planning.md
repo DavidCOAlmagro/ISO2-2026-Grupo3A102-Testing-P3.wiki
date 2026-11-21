@@ -19,11 +19,23 @@
 
 | # | Task | What it includes | Owner | Issue |
 |---|---|---|---|---|
-| T1 | Maven skeleton | `pom.xml` with JUnit, Surefire and JaCoCo; `.gitignore`; empty packages; README with how to build and the answers Q1–Q8 | *to agree* | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
-| T2 | Domain and irrigation rules | Input data validated in the constructor, exceptions, and the method that returns the recommendation | *to agree* | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3) |
-| T3 | Console interface | Command-line interface not coupled to the domain, and a CI workflow with `mvn verify` | *to agree* | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
+| T1 | Maven skeleton and CI | `pom.xml` with JUnit, Surefire and JaCoCo; `.gitignore`; empty packages; README with how to build, the answers Q1–Q8 and the guides for Pair 1 and Pair 2; CI workflow with `mvn verify` | *to agree* | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
+| T2 | Domain and irrigation rules | Input data validated in the constructor, exceptions, and the method that returns the recommendation; completes the "Methods to test" table of the README | *to agree* | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3) |
+| T3 | Console interface | Command-line interface not coupled to the domain, and how to run it in the README | *to agree* | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
 
 T1 goes first, because T2 and T3 start from the skeleton on `develop`. The repository owner cannot approve his own pull requests, so each pull request is approved by another member of the trio.
+
+## Make it easy for the next pairs
+
+Pair 1 designs the tests from our code, and Pair 2 writes them. The simpler and clearer Step 1 is, the less they have to ask:
+
+- The limits of the rules (10, 20, 40, 60, 5, 25, 12:00, 16:00) are named constants, *because* Pair 1 takes the boundary values from them.
+- One public method with the logic, as simple `if` statements in the order of the decision table of the README, *because* the pseudocode, the decision coverage and MC/DC come straight from it.
+- Javadoc on every public method: what it receives, what it returns and what it throws, *because* Pair 2 writes the tests without having written the code.
+- The domain has no console, *because* JUnit can then test the rules by calling one method.
+- The CI runs `mvn verify` on every pull request, *because* the reviewer sees that it builds and passes on a clean machine.
+- The README has a guide for each pair: [For Pair 1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#for-pair-1--test-design-step-2) (inputs, outputs, decision table, limits) and [For Pair 2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3#for-pair-2--junit-tests-step-3) (step by step), and the wiki has a [[Test reports]] page ready to fill in.
+- Optional, at the end of Step 1: a small class diagram in the README.
 
 ## Proposed dates (to reach 15/12/2026)
 
@@ -39,6 +51,7 @@ T1 goes first, because T2 and T3 start from the skeleton on `develop`. The repos
 ## How we work
 
 - `main` and `develop` are protected: they only change through pull requests approved by someone other than the author (D-001 of the main repository).
-- Step 1: each task on a `feature/short-description` branch created from `develop`, with a pull request to `develop` that closes its issue.
-- Step 3: Pair 2 works on a `hotfix` branch created from `develop` (required by the statement), sets `haltOnFailure` to `true` in `pom.xml`, and opens a pull request to `develop`.
+- Step 1: each task on a `feature/short-description` branch created from `develop`, with a pull request to `develop`. GitHub only closes issues by itself for pull requests to `main`, so the issue is closed by hand after the merge.
+- GitHub Actions runs `mvn verify` on every pull request (from T1 on).
+- Step 3: Pair 2 works on a `hotfix` branch created from `develop` (required by the statement), sets `haltOnFailure` to `true` in `pom.xml`, fills in [[Test reports]], and opens a pull request to `develop`.
 - Each pull request says which issue it closes.
