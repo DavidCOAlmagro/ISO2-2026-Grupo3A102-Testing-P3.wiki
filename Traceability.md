@@ -20,7 +20,7 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 
 | What | Who | Link |
 |---|---|---|
-| Accept the invitation to the repository (Denis, Rodrigo, Adam, Javier, Ignacio) | Each member | — |
+| Accept the invitation to the repository (Rodrigo, Ignacio) | Each member | — |
 | Approve and merge the Maven skeleton, with the answers to Q1–Q8 | Denis or Rodrigo approves | [#1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/1) |
-| Merge the CI workflow (after #1) and close #2 by hand | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
-| Agree who does each task of Step 1 | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2), [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3), [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
+| Merge the CI workflow (after #1); it closes #2 | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
+| Assign #3 to Rodrigo once the invitation is accepted (#2 David and #4 Denis are assigned) | David | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3), [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |

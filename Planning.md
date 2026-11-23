@@ -19,11 +19,11 @@
 
 | # | Task | What it includes | Owner | Issue |
 |---|---|---|---|---|
-| T1 | Maven skeleton and CI | `pom.xml` with JUnit, Surefire and JaCoCo; `.gitignore`; empty packages; README with how to build, the answers Q1–Q8 and the guides for Pair 1 and Pair 2; CI workflow with `mvn verify` | *to agree* | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
-| T2 | Domain and irrigation rules | Input data validated in the constructor, exceptions, and the method that returns the recommendation; completes the "Methods to test" table of the README | *to agree* | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3) |
-| T3 | Console interface | Command-line interface not coupled to the domain, and how to run it in the README | *to agree* | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
+| T1 | Maven skeleton and CI | `pom.xml` with JUnit, Surefire and JaCoCo; `.gitignore`; empty packages; README with how to build, the answers Q1–Q8 and the guides for Pair 1 and Pair 2; CI workflow with `mvn verify` | David | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
+| T2 | Domain and irrigation rules | Input data validated in the constructor, exceptions, and the method that returns the recommendation; completes the "Methods to test" table of the README | Rodrigo | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3) |
+| T3 | Console interface | Command-line interface not coupled to the domain, and how to run it in the README | Denis | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
 
-T1 goes first, because T2 and T3 start from the skeleton on `develop`. The repository owner cannot approve his own pull requests, so each pull request is approved by another member of the trio.
+T1 goes first, because T2 and T3 start from the skeleton on `develop`. Nobody can approve their own pull request, so each pull request is approved by another member of the trio.
 
 ## Make it easy for the next pairs
 
@@ -51,7 +51,7 @@ Pair 1 designs the tests from our code, and Pair 2 writes them. The simpler and 
 ## How we work
 
 - `main` and `develop` are protected: they only change through pull requests approved by someone other than the author (D-001 of the main repository).
-- Step 1: each task on a `feature/short-description` branch created from `develop`, with a pull request to `develop`. GitHub only closes issues by itself for pull requests to `main`, so the issue is closed by hand after the merge.
+- Step 1: each task on a `feature/short-description` branch created from `develop`, with a pull request to `develop` that says `Closes #n`: `develop` is the default branch, so GitHub closes the issue when the pull request is merged.
 - GitHub Actions runs `mvn verify` on every pull request (from T1 on).
 - Step 3: Pair 2 works on a `hotfix` branch created from `develop` (required by the statement), sets `haltOnFailure` to `true` in `pom.xml`, fills in [[Test reports]], and opens a pull request to `develop`.
 - Each pull request says which issue it closes.

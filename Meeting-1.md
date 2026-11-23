@@ -37,7 +37,7 @@
      3. Write the code and make small commits with clear messages.
      4. Open a pull request from your branch to `develop`, and write in it which issue it belongs to.
      5. Another member of the trio reviews it and approves it. When the CI is merged, GitHub also checks that `mvn verify` passes.
-     6. Merge it, and **close the issue by hand**: GitHub only closes issues by itself for pull requests to `main`.
+     6. Write `Closes #n` in the pull request: when it is merged into `develop` (the default branch), GitHub closes the issue by itself.
    - **Remember:** never commit directly on `develop` or `main` (GitHub will not let you).
 
 4. **Review the decisions Q1–Q8 (10 min).**
