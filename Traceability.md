@@ -15,12 +15,18 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 | 21/11/2026 | One issue per task of Step 1, without owner | David | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2), [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3), [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
 | 21/11/2026 | Wiki pages [[Irrigation]] and Traceability, plan to follow in [[Planning]] | David | — |
 | 21/11/2026 | To make it easy for the next pairs: README guides for Pair 1 and Pair 2, code rules in #3 and #4, CI moved to T1, page [[Test reports]] | David | [#1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/1) |
+| 24/11/2026 | Rodrigo accepted the invitation to the repository, and #3 is assigned to him | Rodrigo | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3) |
+| 24/11/2026 | Maven skeleton with the answers Q1–Q8 approved by Denis and merged into `develop` | Denis, Rodrigo | [#1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/1) |
+| 24/11/2026 | AGENTS.md and DECISIONS.md approved by Denis and merged into `develop` | Denis, Rodrigo | [#5](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/5) |
+| 24/11/2026 | Pull request of task T2: `GreenhouseConditions` (inputs validated in the constructor and `recommend()`), `Recommendation` and `InvalidReadingException`; table "Methods to test" of the README completed | Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
+| 24/11/2026 | Rows 4 and 5 of the decision table merged into one rule with nested `if`s, without conditions that never decide the result; same outputs as before | Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
+| 24/11/2026 | Pull request of T2 reviewed and approved; the texts of the review fixed and a note for MC/DC added under the decision table | David, Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
 
 ## Pending
 
 | What | Who | Link |
 |---|---|---|
-| Accept the invitation to the repository (Rodrigo, Ignacio) | Each member | — |
-| Approve and merge the Maven skeleton, with the answers to Q1–Q8 | Denis or Rodrigo approves | [#1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/1) |
-| Merge the CI workflow (after #1); it closes #2 | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
-| Assign #3 to Rodrigo once the invitation is accepted (#2 David and #4 Denis are assigned) | David | [#3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/3), [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
+| Accept the invitation to the repository (Ignacio) | Ignacio | — |
+| Merge the CI workflow; it closes #2 | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
+| Merge the pull request of T2; it closes #3 | Pair 3 | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
+| Console interface (T3) | Denis | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
