@@ -9,7 +9,7 @@
 ## Plan to follow
 
 1. **Now:** Denis and Rodrigo accept the invitation; pull request [#1](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/1) (Maven skeleton, with the coverage check as a warning until Step 3) is approved and merged.
-2. **Trio meeting:** review the answers Q1–Q8 of the README and agree who does T1, T2 and T3.
+2. Review the answers Q1–Q8 of the README and agree who does T1, T2 and T3.
 3. **Program Irrigation** on `feature` branches with pull requests, reviewed by another member of the trio. Simple code that is easy to test: domain separated from the console, validations in the constructor and exceptions.
 4. **Deliver Step 1:** code on `develop`, tell Pair 1 that they can start the test design, and close [igrt08-uclm/2026-ISO2-3A1.02#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162).
 5. **Meanwhile**, when Adam and Javier have Scholarships, Pair 3 starts its test design ([#160](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/160), the PDF).
