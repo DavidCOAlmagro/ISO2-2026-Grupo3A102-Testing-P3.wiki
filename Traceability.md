@@ -21,6 +21,7 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 | 24/11/2026 | Pull request of task T2: `GreenhouseConditions` (inputs validated in the constructor and `recommend()`), `Recommendation` and `InvalidReadingException`; table "Methods to test" of the README completed | Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
 | 24/11/2026 | Rows 4 and 5 of the decision table merged into one rule with nested `if`s, without conditions that never decide the result; same outputs as before | Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
 | 24/11/2026 | Pull request of T2 reviewed and approved; the texts of the review fixed and a note for MC/DC added under the decision table | David, Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
+| 29/11/2026 | Step 3: JUnit tests of the design of Pair 1 (TC, MC/DC, error guessing, boundary values) plus console cases of Pair 2, `haltOnFailure` true; 94 tests, 98 % lines and 100 % branches; merged into `develop` (`86ab693`) | Pair 2 (Adam, Javier), approved by Pair 3 | [#23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23) · [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) |
 
 ## Pending
 
