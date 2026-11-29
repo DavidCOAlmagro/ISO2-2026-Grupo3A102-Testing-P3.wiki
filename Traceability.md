@@ -29,9 +29,10 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 | 29/11/2026 | Final pull request `develop` → `main`, approved by Denis and merged: Problem 3 is finished | Pair 3 | [#24](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/24) · [#11](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/11) |
 | 29/11/2026 | Setup closed: the project board is not created (closed as not planned), because the problem is finished and its tasks are in the issues and this page | Pair 3 | [#10](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/10) · [#6](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/6) |
 | 29/11/2026 | Wiki page [[Time tracking]] added; coverage note of the README and status of the decisions updated, approved by Denis and merged into `develop` | David | [#31](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/31) |
+| 29/11/2026 | Documentation update taken from `develop` to `main`, approved by Denis and merged | Pair 3 | [#32](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/32) |
 
 ## Pending
 
 | What | Who | Link |
 |---|---|---|
-| Take the update of README and DECISIONS.md ([#31](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/31), documentation only) from `develop` to `main` | Pair 3 | — |
+| Nothing: Problem 3 is finished | — | — |
