@@ -8,8 +8,8 @@ Main repository of the team: [2026-ISO2-3A1.02](https://github.com/igrt08-uclm/2
 
 | Step | Subgroup | Members | Issue | Result |
 |---|---|---|---|---|
-| Step 1 – Program | Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo | [#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162) | Code on `develop` *(pending)* |
-| Step 2 – Test design | Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres | [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) | PDF `ISO2-2026-Grupo3A102-Testing-P3.pdf` *(pending)* |
+| Step 1 – Program | Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo | [#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162) | Code on `develop` |
+| Step 2 – Test design | Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres | [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) | PDF [ISO2-2026-Grupo3A102-Testing-P3.pdf](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/blob/develop/ISO2-2026-Grupo3A102-Testing-P3.pdf) |
 | Step 3 – JUnit tests | Pair 2 | Adam Gouram El Bouhali, Javier Villanueva Crespo | [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) | Tests on `develop` ([#23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23)); results in [[Test reports]] |
 
 All the T2 issues are in the main repository: [#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155) and its sub-issues.

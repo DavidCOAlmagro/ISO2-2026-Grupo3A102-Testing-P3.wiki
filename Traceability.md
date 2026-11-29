@@ -29,5 +29,4 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 |---|---|---|
 | Accept the invitation to the repository (Ignacio) | Ignacio | — |
 | Merge the CI workflow; it closes #2 | Pair 3 | [#2](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/2) |
-| Merge the pull request of T2; it closes #3 | Pair 3 | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
-| Console interface (T3) | Denis | [#4](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/issues/4) |
+| Approve and merge the final pull request `develop` → `main` | Pair 3 | [#24](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/24) |
