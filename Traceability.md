@@ -23,6 +23,7 @@ What has been done in Problem 3 (Irrigation), with its date and where to find it
 | 24/11/2026 | Pull request of T2 reviewed and approved; the texts of the review fixed and a note for MC/DC added under the decision table | David, Rodrigo | [#20](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/20) |
 | 29/11/2026 | Step 3: JUnit tests of the design of Pair 1 (TC, MC/DC, error guessing, boundary values) plus console cases of Pair 2, `haltOnFailure` true; 94 tests, 98 % lines and 100 % branches; merged into `develop` (`86ab693`) | Pair 2 (Adam, Javier), approved by Pair 3 | [#23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23) · [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) |
 | 29/11/2026 | Step 2: test design completed with the 10 sections of TW.02.01 (cases EU, PW and INV added); merged into `develop` | Pair 1 (Marcos, Ignacio), approved by Pair 3 | [#25](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/25) · [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) |
+| 29/11/2026 | Step 3, second part: tests of each use (EU), invalid (INV) and pairwise (PW) of the completed design; 200 tests, 98 % lines and 100 % branches | Pair 2 (Adam, Javier) | [#26](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/26) · [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) |
 
 ## Pending
 
