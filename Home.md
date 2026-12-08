@@ -6,13 +6,30 @@ Main repository of the team: [2026-ISO2-3A1.02](https://github.com/igrt08-uclm/2
 
 ## Who does each step
 
-| Step | Subgroup | Members | Issue | Result |
+| Step | Subgroup | Members (GitHub username) | Issue | Result |
 |---|---|---|---|---|
-| Step 1 – Program | Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo | [#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162) | Code on `develop` |
-| Step 2 – Test design | Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres | [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) | PDF [ISO2-2026-Grupo3A102-Testing-P3.pdf](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/blob/develop/ISO2-2026-Grupo3A102-Testing-P3.pdf) |
-| Step 3 – JUnit tests | Pair 2 | Adam Gouram El Bouhali, Javier Villanueva Crespo | [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) | Tests on `develop` ([#23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23), [#26](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/26)); results in [[Test reports]] |
+| Step 1 – Program | Pair 3 | Denis-Alexandru Ionescu Telibasa (`DenisIonescu`), Rodrigo Muñoz Martín (`RodrigoMunozMartin`), David Calzado Olmo (`DavidCOAlmagro`) | [#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162) | Code on `develop` |
+| Step 2 – Test design | Pair 1 | Marcos Loro Carrasco (`MarcosLorCar`), Ignacio Romero Torres (`igrt08-uclm`) | [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) | PDF [ISO2-2026-Grupo3A102-Testing-P3.pdf](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/blob/develop/ISO2-2026-Grupo3A102-Testing-P3.pdf) |
+| Step 3 – JUnit tests | Pair 2 | Adam Gouram El Bouhali (`AdamGouram`), Javier Villanueva Crespo (`JavierVilla5`) | [#164](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/164) | Tests on `develop` ([#23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23), [#26](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/26)); results in [[Test reports]] |
 
-All the T2 issues are in the main repository: [#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155) and its sub-issues.
+All the T2 issues of the team are in the main repository: [#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155) and its sub-issues.
+
+## Testing repositories
+
+- **P1 · Parking:** [ISO2-2026-Grupo3A102-Testing-P1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1)
+- **P2 · Scholarships:** [ISO2-2026-Grupo3A102-Testing-P2](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2)
+- **P3 · Irrigation (this repo):** [ISO2-2026-Grupo3A102-Testing-P3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3)
+
+## AI usage in Problem 3
+
+All AI tools used are cloud-hosted services, so their quantization is **not disclosed** by the providers. All generated code, test tables, and JUnit tests were reviewed and verified with Maven, Surefire, and JaCoCo.
+
+| Step | Member | Tool | Model(s) | Quantization | Purpose |
+|---|---|---|---|---|---|
+| Step 1 – Program | Denis Ionescu (`DenisIonescu`), Rodrigo Muñoz (`RodrigoMunozMartin`), David Calzado (`DavidCOAlmagro`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | Implementing the Irrigation recommendation logic and CLI |
+| Step 2 – Test design | Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini (Gemini 4 Neon / Hydrogen) | Not disclosed | Designing test cases, boundary values, and test design document |
+| Step 2 – Test design | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; `freellmapi` | Free cloud models (e.g. DeepSeek) | Not disclosed | Manual test design and occasional drafting/checks |
+| Step 3 – JUnit tests | Adam Gouram (`AdamGouram`), Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Writing 200 JUnit tests from the test design and verifying JaCoCo coverage |
 
 ## Pages
 
